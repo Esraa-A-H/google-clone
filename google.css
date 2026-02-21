@@ -1,0 +1,23 @@
+body {
+        font-family: Arial;
+        text-align: center;
+        margin-top: 150px;
+}
+
+img {
+        width: 272px;
+}
+
+input {
+        width: 500px;
+        padding: 10px;
+        border-radius: 20px;
+        border: 1px solid #dfe1e5;
+}
+
+button {
+        padding: 10px 20px;
+        margin: 10px;
+        border: none;
+        background: #f8f9fa;
+}
